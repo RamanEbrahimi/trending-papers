@@ -57,7 +57,7 @@ You can also set defaults in `config.yaml` (see that file for fields).
 
 ## Weekly Trending Papers (auto-updated)
 
-Last update: 2026-11-02 14:28 UTC
+Last update: 2026-11-16 14:28 UTC
 
 Last update: 2025-08-12 22:37 UTC
 
@@ -68,16 +68,16 @@ Overall (all types) — window last 10 days; topic: All topics. Sampled up to 20
 
 | # | Title | Year | Recent | Total | Venue | Authors |
 |---:|---|---:|---:|---:|---|---|
-| 1 | [Accurate structure prediction of biomolecular interactions with AlphaFold 3](https://doi.org/10.1038/s41586-024-07487-w) | 2024 | 14 | 15861 | Nature | Josh Abramson, Jonas Adler, Jack Dunger, et al. |
-| 2 | [Agentic AI Assurance Test Taxonomy v1](https://doi.org/10.5281/zenodo.23587406) | 2026 | 13 | 16 | Zenodo (CERN European Organization for Nuclear Research) | Srinivas Padmanabhuni |
-| 3 | [The Frohmanian Symplectic Tether: A Canonical Minimal Metric Correction to the Arnold Lie–Poisson Bracket on the Coadjoint Orbit](https://doi.org/10.5281/zenodo.21856429) | 2026 | 13 | 24 | Zenodo (CERN European Organization for Nuclear Research) | Benjamin Frohman |
-| 4 | [Agentic AI Assurance Test Catalogue — Day 1 Addendum (Tests T1-001–T1-007)](https://doi.org/10.5281/zenodo.23592356) | 2026 | 12 | 14 | Zenodo (CERN European Organization for Nuclear Research) | Srinivas Padmanabhuni |
-| 5 | [Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2](https://doi.org/10.1186/s13059-014-0550-8) | 2014 | 12 | 95142 | Genome biology | Michael I. Love, Wolfgang K. Huber, Simon Anders |
-| 6 | [Agentic AI Assurance Test Catalogue — Day 2 Addendum (Tests T1-008–T1-014)](https://doi.org/10.5281/zenodo.23593960) | 2026 | 11 | 13 | Zenodo (CERN European Organization for Nuclear Research) | Srinivas Padmanabhuni |
-| 7 | [The Triangular Lattice and Universal Optimality: human proofs, Lean 4 verification, numerical validation in Python and Rust, and physics from fluids to plasmas (a textbook for students)](https://doi.org/10.5281/zenodo.23295141) | 2026 | 11 | 13 | Zenodo (CERN European Organization for Nuclear Research) | Xavier Callens |
-| 8 | [508(c)(1)(A) Religious University Explained: What It Means for Ifa Education in America](https://doi.org/10.5281/zenodo.23618072) | 2026 | 11 | 14 | Zenodo (CERN European Organization for Nuclear Research) | Oluwo Jolaoso Osainbola |
-| 9 | [Integrated analysis of multimodal single-cell data](https://doi.org/10.1016/j.cell.2021.04.048) | 2021 | 11 | 15523 | Cell | Yuhan Hao, Stephanie Hao, Erica Andersen‐Nissen, et al. |
-| 10 | [STAR: ultrafast universal RNA-seq aligner](https://doi.org/10.1093/bioinformatics/bts635) | 2012 | 11 | 51628 | Bioinformatics | Alexander Dobin, Carrie Davis, Felix J. Schlesinger, et al. |
+| 1 | [Qwen3-VL Technical Report](https://doi.org/10.48550/arxiv.2511.21631) | 2025 | 49 | 5253 | arXiv (Cornell University) | Bai, Shuai, Yuxuan Cai, Ruizhe Chen, et al. |
+| 2 | [High-Resolution Image Synthesis with Latent Diffusion Models](https://doi.org/10.1109/cvpr52688.2022.01042) | 2022 | 47 | 20739 | IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings | Robin Rombach, Andreas Blattmann, Dominik Lorenz, et al. |
+| 3 | [GPT-4 Technical Report](https://doi.org/10.48550/arxiv.2303.08774) | 2023 | 46 | 55729 | arXiv (Cornell University) | OpenAI, Achiam, Josh, Adler, Steven, et al. |
+| 4 | [Qwen2.5-VL Technical Report](https://doi.org/10.48550/arxiv.2502.13923) | 2025 | 45 | 8551 | arXiv (Cornell University) | Bai, Shuai, Keqin Chen, Xuejing Liu, et al. |
+| 5 | [The Unreasonable Effectiveness of Deep Features as a Perceptual Metric](https://doi.org/10.1109/cvpr.2018.00068) | 2018 | 32 | 16329 | IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings | Richard Zhang, Phillip Isola, Alexei A. Efros, et al. |
+| 6 | [DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning](https://doi.org/10.1038/s41586-025-09422-z) | 2025 | 31 | 18918 | Nature | Daya Guo, Dejian Yang, Haowei Zhang, et al. |
+| 7 | [Learning Transferable Visual Models From Natural Language Supervision](https://doi.org/10.48550/arxiv.2103.00020) | 2021 | 30 | 19274 | arXiv (Cornell University) | Alec Radford, Jong Wook Kim, Chris Hallacy, et al. |
+| 8 | [SciPy 1.0: fundamental algorithms for scientific computing in Python](https://doi.org/10.1038/s41592-019-0686-2) | 2020 | 30 | 47096 | Nature Methods | Pauli Virtanen, Ralf Gommers, Travis E. Oliphant, et al. |
+| 9 | [Qwen3 Technical Report](https://doi.org/10.48550/arxiv.2505.09388) | 2025 | 29 | 17885 | arXiv (Cornell University) | Yang, An, A. Li, Baosong Yang, et al. |
+| 10 | [DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models](https://doi.org/10.48550/arxiv.2402.03300) | 2024 | 28 | 11187 | arXiv (Cornell University) | Zhihong Shao, Peiyi Wang, Qihao Zhu, et al. |
 
 ### Topic: machine learning
 
@@ -85,16 +85,16 @@ Topic: machine learning — window last 10 days. Sampled up to 2000 recent works
 
 | # | Title | Year | Recent | Total | Venue | Authors |
 |---:|---|---:|---:|---:|---|---|
-| 1 | [Random Forests](https://doi.org/10.1023/a:1010933404324) | 2001 | 149 | 133171 | Machine Learning | Leo Breiman |
-| 2 | [XGBoost](https://doi.org/10.1145/2939672.2939785) | 2016 | 95 | 54285 | ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) | Tianqi Chen, Carlos Guestrin |
-| 3 | [Greedy function approximation: A gradient boosting machine.](https://doi.org/10.1214/aos/1013203451) | 2001 | 54 | 30567 | The Annals of Statistics | Jerome H. Friedman |
-| 4 | [Support-Vector Networks](https://doi.org/10.1007/bf00994018) | 1995 | 39 | 59474 | Machine Learning | Corinna Cortes, Vladimir N. Vapnik |
-| 5 | [From local explanations to global understanding with explainable AI for trees](https://doi.org/10.1038/s42256-019-0138-9) | 2020 | 27 | 10590 | Nature Machine Intelligence | Scott Lundberg, Gabriel Erion, Hugh Chen, et al. |
-| 6 | [TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods](https://doi.org/10.1136/bmj-2023-078378) | 2024 | 23 | 4718 | BMJ | Professor Gary S. Collins, Karel G.M. Moons, Paula Dhiman, et al. |
-| 7 | [Cross‐validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure](https://doi.org/10.1111/ecog.02881) | 2016 | 20 | 3739 | Ecography | David R. Roberts, Volker Bahn, Simone Ciuti, et al. |
-| 8 | [Extremely randomized trees](https://doi.org/10.1007/s10994-006-6226-1) | 2006 | 18 | 9327 | Machine Learning | Pierre Geurts, Damien Ernst, Louis A. Wehenkel |
-| 9 | [Long Short-Term Memory](https://doi.org/10.1162/neco.1997.9.8.1735) | 1997 | 18 | 102398 | Neural Computation | Sepp Hochreiter, Jürgen Schmidhuber |
-| 10 | [Deep learning](https://doi.org/10.1038/nature14539) | 2015 | 16 | 84170 | Nature | Yann LeCun, Yoshua Bengio, Geoffrey E. Hinton |
+| 1 | [Random Forests](https://doi.org/10.1023/a:1010933404324) | 2001 | 173 | 143241 | Machine Learning | Leo Breiman |
+| 2 | [XGBoost: A Scalable Tree Boosting System](https://doi.org/10.1145/2939672.2939785) | 2016 | 124 | 63290 | ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) | Tianqi Chen, Carlos Guestrin |
+| 3 | [Greedy function approximation: A gradient boosting machine.](https://doi.org/10.1214/aos/1013203451) | 2001 | 75 | 32984 | The Annals of Statistics | Jerome H. Friedman |
+| 4 | [TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods](https://doi.org/10.1136/bmj-2023-078378) | 2024 | 53 | 6530 | BMJ | Professor Gary S. Collins, Karel G.M. Moons, Paula Dhiman, et al. |
+| 5 | [Support-Vector Networks](https://doi.org/10.1007/bf00994018) | 1995 | 51 | 62518 | Machine Learning | Corinna Cortes, Vladimir N. Vapnik |
+| 6 | [From local explanations to global understanding with explainable AI for trees](https://doi.org/10.1038/s42256-019-0138-9) | 2020 | 48 | 12391 | Nature Machine Intelligence | Scott Lundberg, Gabriel Erion, Hugh Chen, et al. |
+| 7 | [A Unified Approach to Interpreting Model Predictions](https://doi.org/10.48550/arxiv.1705.07874) | 2017 | 33 | 25423 | arXiv (Cornell University) | Scott Lundberg, Su‐In Lee |
+| 8 | [Cross‐validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure](https://doi.org/10.1111/ecog.02881) | 2016 | 31 | 4631 | Ecography | David R. Roberts, Volker Bahn, Simone Ciuti, et al. |
+| 9 | [SMOTE: Synthetic Minority Over-sampling Technique](https://doi.org/10.1613/jair.953) | 2002 | 25 | 35148 | Journal of Artificial Intelligence Research | Nitesh V. Chawla, Kevin W. Bowyer, Lawrence Hall, et al. |
+| 10 | [Long Short-Term Memory](https://doi.org/10.1162/neco.1997.9.8.1735) | 1997 | 25 | 109241 | Neural Computation | Sepp Hochreiter, Jürgen Schmidhuber |
 
 #### Recent Movers in machine learning
 
@@ -102,15 +102,13 @@ Papers from the last 3 years (2023-2026) with most recent citations in **machine
 
 | # | Title | Year | Recent | Total | Venue | Authors |
 |---:|---|---:|---:|---:|---|---|
-| 1 | [TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods](https://doi.org/10.1136/bmj-2023-078378) | 2024 | 23 | 4718 | BMJ | Professor Gary S. Collins, Karel G.M. Moons, Paula Dhiman, et al. |
-| 2 | [Leakage and the reproducibility crisis in machine-learning-based science](https://doi.org/10.1016/j.patter.2023.100804) | 2023 | 10 | 1387 | Patterns | Sayash Kapoor, Arvind Narayanan |
-| 3 | [PROBAST+AI: an updated quality, risk of bias, and applicability assessment tool for prediction models using regression or artificial intelligence methods](https://doi.org/10.1136/bmj-2024-082505) | 2025 | 8 | 1069 | BMJ | Karel G.M. Moons, Johanna AAG Damen, Tabea Kaul, et al. |
-| 4 | [A foundation model for atomistic materials chemistry](https://doi.org/10.1063/5.0297006) | 2025 | 7 | 609 | The Journal of Chemical Physics | Ilyes Batatia, Philipp Benner, Yuan Chiang, et al. |
-| 5 | [Practical guide to SHAP analysis: Explaining supervised machine learning model predictions in drug development](https://doi.org/10.1111/cts.70056) | 2024 | 7 | 871 | Clinical and Translational Science | Ana Victoria Ponce Bobadilla, Vanessa Schmitt, Corinna S. Maier, et al. |
-| 6 | [Evaluation of clinical prediction models (part 2): how to undertake an external validation study](https://doi.org/10.1136/bmj-2023-074820) | 2024 | 6 | 454 | BMJ | Richard D Riley, Lucinda Archer, Kym I E Snell, et al. |
-| 7 | [The ChEMBL Database in 2023: a drug discovery platform spanning multiple bioactivity data types and time periods](https://doi.org/10.1093/nar/gkad1004) | 2023 | 5 | 1466 | Nucleic Acids Research | Barbara Zdrazil, Eloy Félix, Fiona M. I. Hunter, et al. |
-| 8 | [Interpreting Black-Box Models: A Review on Explainable Artificial Intelligence](https://doi.org/10.1007/s12559-023-10179-8) | 2023 | 5 | 2135 | Cognitive Computation | Vikas Hassija, Vinay Chamola, Atmesh Mahapatra, et al. |
-| 9 | [Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries](https://doi.org/10.3322/caac.21834) | 2024 | 5 | 27064 | CA A Cancer Journal for Clinicians | Freddie Bray, Mathieu Laversanne, Hyuna Sung, et al. |
+| 1 | [TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods](https://doi.org/10.1136/bmj-2023-078378) | 2024 | 53 | 6530 | BMJ | Professor Gary S. Collins, Karel G.M. Moons, Paula Dhiman, et al. |
+| 2 | [Leakage and the reproducibility crisis in machine-learning-based science](https://doi.org/10.1016/j.patter.2023.100804) | 2023 | 24 | 2412 | Patterns | Sayash Kapoor, Arvind Narayanan |
+| 3 | [PROBAST+AI: an updated quality, risk of bias, and applicability assessment tool for prediction models using regression or artificial intelligence methods](https://doi.org/10.1136/bmj-2024-082505) | 2025 | 11 | 1540 | BMJ | Karel G.M. Moons, Johanna AAG Damen, Tabea Kaul, et al. |
+| 4 | [A foundation model for atomistic materials chemistry](https://doi.org/10.1063/5.0297006) | 2025 | 8 | 1289 | The Journal of Chemical Physics | Ilyes Batatia, Philipp Benner, Yuan Chiang, et al. |
+| 5 | [PubChem 2025 update](https://doi.org/10.1093/nar/gkae1059) | 2024 | 7 | 1754 | Nucleic Acids Research | Sunghwan Kim, Jie Chen, Tiejun Cheng, et al. |
+| 6 | [Learning skillful medium-range global weather forecasting](https://doi.org/10.1126/science.adi2336) | 2023 | 7 | 2510 | Science | Rémi Lam, Álvaro Sánchez‐González, Matthew Willson, et al. |
+| 7 | [Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries](https://doi.org/10.3322/caac.21834) | 2024 | 7 | 39689 | CA A Cancer Journal for Clinicians | Freddie Bray, Mathieu Laversanne, Hyuna Sung, et al. |
 
 ### Topic: large language models
 
@@ -118,16 +116,16 @@ Topic: large language models — window last 10 days. Sampled up to 2000 recent 
 
 | # | Title | Year | Recent | Total | Venue | Authors |
 |---:|---|---:|---:|---:|---|---|
-| 1 | [Survey of Hallucination in Natural Language Generation](https://doi.org/10.1145/3571730) | 2022 | 26 | 5025 | ACM Computing Surveys | Ziwei Ji, Nayeon Lee, Rita Frieske, et al. |
-| 2 | [Large language models in medicine](https://doi.org/10.1038/s41591-023-02448-8) | 2023 | 22 | 3929 | Nature Medicine | Arun James Thirunavukarasu, Darren Shu Jeng Ting, Kabilan Elangovan, et al. |
-| 3 | [Chain-Of-Thought Prompting Elicits Reasoning in Large Language Models](https://doi.org/10.52202/068431-1800) | 2022 | 20 | 4505 | neural information processing systems | Jason Wei, Xuezhi Wang, Dale Schuurmans, et al. |
-| 4 | [Training Language Models to Follow Instructions with Human Feedback](https://doi.org/10.52202/068431-2011) | 2022 | 19 | 3117 | neural information processing systems | Long Ouyang, Jeffrey Wu, Xu Jiang, et al. |
-| 5 | [Large language models encode clinical knowledge](https://doi.org/10.1038/s41586-023-06291-2) | 2023 | 18 | 4088 | Nature | Karan Singhal, Shekoofeh Azizi, Tao Tu, et al. |
-| 6 | [On the Dangers of Stochastic Parrots](https://doi.org/10.1145/3442188.3445922) | 2021 | 18 | 6988 | ACM Conference on Fairness, Accountability, and Transparency (FAccT) | Emily M. Bender, Timnit Gebru, Angelina McMillan-Major, et al. |
-| 7 | [Comparing Physician and Artificial Intelligence Chatbot Responses to Patient Questions Posted to a Public Social Media Forum](https://doi.org/10.1001/jamainternmed.2023.1838) | 2023 | 15 | 2614 | JAMA Internal Medicine | John W. Ayers, Adam Poliak, Mark H. Dredze, et al. |
-| 8 | [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://doi.org/10.18653/v1/n19-1423) | 2019 | 15 | 48541 | Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT) | Jacob Devlin, Ming-Wei Chang, Kenton Lee, et al. |
-| 9 | [The PRISMA 2020 statement: an updated guideline for reporting systematic reviews](https://doi.org/10.1136/bmj.n71) | 2021 | 15 | 108283 | BMJ | Matthew James Page, Joanne E. McKenzie, Patrick M. Bossuyt, et al. |
-| 10 | [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://doi.org/10.52202/075280-2020) | 2023 | 14 | 1888 | neural information processing systems | Lianmin Zheng, Wei-Lin Chiang, Ying Sheng, et al. |
+| 1 | [Qwen3 Technical Report](https://doi.org/10.48550/arxiv.2505.09388) | 2025 | 78 | 17885 | arXiv (Cornell University) | Yang, An, A. Li, Baosong Yang, et al. |
+| 2 | [The Llama 3 Herd of Models](https://doi.org/10.48550/arxiv.2407.21783) | 2024 | 66 | 23975 | arXiv (Cornell University) | Grattafiori, Aaron, Abhimanyu Dubey, Jauhri, Abhinav, et al. |
+| 3 | [GPT-4 Technical Report](https://doi.org/10.48550/arxiv.2303.08774) | 2023 | 60 | 55729 | arXiv (Cornell University) | OpenAI, Achiam, Josh, Adler, Steven, et al. |
+| 4 | [Socratic guiding questions in synthetic arithmetic data: matched LoRA runs (revision v2)](https://doi.org/10.48550/arxiv.2110.14168) | 2021 | 45 | 11470 | arXiv (Cornell University) | Karl Cobbe, Vineet Kosaraju, Mohammad Bavarian, et al. |
+| 5 | [DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning](https://doi.org/10.1038/s41586-025-09422-z) | 2025 | 42 | 18918 | Nature | Daya Guo, Dejian Yang, Haowei Zhang, et al. |
+| 6 | [Chain-Of-Thought Prompting Elicits Reasoning in Large Language Models](https://doi.org/10.52202/068431-1800) | 2022 | 37 | 14100 | neural information processing systems | Jason Wei, Xuezhi Wang, Dale Schuurmans, et al. |
+| 7 | [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://doi.org/10.18653/v1/n19-1423) | 2019 | 37 | 57890 | Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT) | Jacob Devlin, Ming-Wei Chang, Kenton Lee, et al. |
+| 8 | [Evaluating Large Language Models Trained on Code](https://doi.org/10.48550/arxiv.2107.03374) | 2021 | 36 | 12210 | arXiv (Cornell University) | Mark I-Cheng Chen, Jerry Tworek, Heewoo Jun, et al. |
+| 9 | [Qwen2.5-VL Technical Report](https://doi.org/10.48550/arxiv.2502.13923) | 2025 | 35 | 8551 | arXiv (Cornell University) | Bai, Shuai, Keqin Chen, Xuejing Liu, et al. |
+| 10 | [Qwen3-VL Technical Report](https://doi.org/10.48550/arxiv.2511.21631) | 2025 | 34 | 5253 | arXiv (Cornell University) | Bai, Shuai, Yuxuan Cai, Ruizhe Chen, et al. |
 
 #### Recent Movers in large language models
 
@@ -135,27 +133,16 @@ Papers from the last 3 years (2023-2026) with most recent citations in **large l
 
 | # | Title | Year | Recent | Total | Venue | Authors |
 |---:|---|---:|---:|---:|---|---|
-| 1 | [Large language models in medicine](https://doi.org/10.1038/s41591-023-02448-8) | 2023 | 22 | 3929 | Nature Medicine | Arun James Thirunavukarasu, Darren Shu Jeng Ting, Kabilan Elangovan, et al. |
-| 2 | [Large language models encode clinical knowledge](https://doi.org/10.1038/s41586-023-06291-2) | 2023 | 18 | 4088 | Nature | Karan Singhal, Shekoofeh Azizi, Tao Tu, et al. |
-| 3 | [Comparing Physician and Artificial Intelligence Chatbot Responses to Patient Questions Posted to a Public Social Media Forum](https://doi.org/10.1001/jamainternmed.2023.1838) | 2023 | 15 | 2614 | JAMA Internal Medicine | John W. Ayers, Adam Poliak, Mark H. Dredze, et al. |
-| 4 | [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://doi.org/10.52202/075280-2020) | 2023 | 14 | 1888 | neural information processing systems | Lianmin Zheng, Wei-Lin Chiang, Ying Sheng, et al. |
-| 5 | [Evaluation and mitigation of the limitations of large language models in clinical decision-making](https://doi.org/10.1038/s41591-024-03097-1) | 2024 | 11 | 798 | Nature Medicine | Paul Hager, Friederike Jungmann, Robbie Holland, et al. |
-| 6 | [Lost in the Middle: How Language Models Use Long Contexts](https://doi.org/10.1162/tacl_a_00638) | 2024 | 11 | 1612 | Transactions of the Association for Computational Linguistics | Nelson F. Liu, Kevin Lin, John Hewitt, et al. |
-| 7 | [Adapted large language models can outperform medical experts in clinical text summarization](https://doi.org/10.1038/s41591-024-02855-5) | 2024 | 10 | 891 | Nature Medicine | Dave Van Veen, Cara Van Uden, Louis Blankemeier, et al. |
-| 8 | [A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions](https://doi.org/10.1145/3703155) | 2024 | 10 | 2525 | ACM Transactions on Information Systems | Lei Huang, Weijiang Yu, Weitao Ma, et al. |
-| 9 | [Performance of ChatGPT on USMLE: Potential for AI-assisted medical education using large language models](https://doi.org/10.1371/journal.pdig.0000198) | 2023 | 10 | 4122 | PLOS Digital Health | Tiffany H. Kung, Morgan Cheatham, ChatGPT, et al. |
-| 10 | [A framework to assess clinical safety and hallucination rates of LLMs for medical text summarisation](https://doi.org/10.1038/s41746-025-01670-7) | 2025 | 9 | 423 | npj Digital Medicine | Elham Asgari, Nina Montaña-Brown, Magda Dubois, et al. |
-
-#### Future Hits in large language models
-
-Papers with high recency ratio but < 100 total citations in **large language models**. Window last 10 days. Sampled up to 2000 recent works.
-
-| # | Title | Year | Recent | Total | Venue | Authors |
-|---:|---|---:|---:|---:|---|---|
-| 1 | [An LLM chatbot to facilitate primary-to-specialist care transitions: a randomized controlled trial](https://doi.org/10.1038/s41591-025-04176-7) | 2026 | 5 | 27 | Nature Medicine | Xinge Tao, Shuya Zhou, Kai Ding, et al. |
-| 2 | [Assessment of Large Language Models in Clinical Reasoning: A Novel Benchmarking Study](https://doi.org/10.1056/aidbp2500120) | 2025 | 4 | 64 | NEJM AI | Liam G. McCoy, Rajiv Swamy, Nidhish Sagar, et al. |
-| 3 | [Expert-Guided Large Language Models for Clinical Decision Support in Precision Oncology](https://doi.org/10.1200/po-24-00478) | 2024 | 4 | 67 | JCO Precision Oncology | Jacqueline Lammert, Tobias F. Dreyer, Sonja Mathes, et al. |
-| 4 | [Scientific Evidence for Clinical Text Summarization Using Large Language Models: Scoping Review](https://doi.org/10.2196/68998) | 2025 | 4 | 84 | Journal of Medical Internet Research | Lydie Bednarczyk, Daniel Reichenpfader, Christophe Gaudet-Blavignac, et al. |
+| 1 | [Qwen3 Technical Report](https://doi.org/10.48550/arxiv.2505.09388) | 2025 | 78 | 17885 | arXiv (Cornell University) | Yang, An, A. Li, Baosong Yang, et al. |
+| 2 | [The Llama 3 Herd of Models](https://doi.org/10.48550/arxiv.2407.21783) | 2024 | 66 | 23975 | arXiv (Cornell University) | Grattafiori, Aaron, Abhimanyu Dubey, Jauhri, Abhinav, et al. |
+| 3 | [GPT-4 Technical Report](https://doi.org/10.48550/arxiv.2303.08774) | 2023 | 60 | 55729 | arXiv (Cornell University) | OpenAI, Achiam, Josh, Adler, Steven, et al. |
+| 4 | [DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning](https://doi.org/10.1038/s41586-025-09422-z) | 2025 | 42 | 18918 | Nature | Daya Guo, Dejian Yang, Haowei Zhang, et al. |
+| 5 | [Qwen2.5-VL Technical Report](https://doi.org/10.48550/arxiv.2502.13923) | 2025 | 35 | 8551 | arXiv (Cornell University) | Bai, Shuai, Keqin Chen, Xuejing Liu, et al. |
+| 6 | [Qwen3-VL Technical Report](https://doi.org/10.48550/arxiv.2511.21631) | 2025 | 34 | 5253 | arXiv (Cornell University) | Bai, Shuai, Yuxuan Cai, Ruizhe Chen, et al. |
+| 7 | [Qwen2.5 Technical Report](https://doi.org/10.48550/arxiv.2412.15115) | 2024 | 32 | 11888 | arXiv (Cornell University) | Qwen, :, Yang An, et al. |
+| 8 | [LLaMA: Open and Efficient Foundation Language Models](https://doi.org/10.48550/arxiv.2302.13971) | 2023 | 30 | 23799 | arXiv (Cornell University) | Hugo Touvron, Thibaut Lavril, Gautier Izacard, et al. |
+| 9 | [DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models](https://doi.org/10.48550/arxiv.2402.03300) | 2024 | 29 | 11187 | arXiv (Cornell University) | Zhihong Shao, Peiyi Wang, Qihao Zhu, et al. |
+| 10 | [Large language models encode clinical knowledge](https://doi.org/10.1038/s41586-023-06291-2) | 2023 | 28 | 5337 | Nature | Karan Singhal, Shekoofeh Azizi, Tao Tu, et al. |
 
 ### Topic: game theory
 
@@ -163,16 +150,16 @@ Topic: game theory — window last 10 days. Sampled up to 2000 recent works. Sho
 
 | # | Title | Year | Recent | Total | Venue | Authors |
 |---:|---|---:|---:|---:|---|---|
-| 1 | [Using thematic analysis in psychology](https://doi.org/10.1191/1478088706qp063oa) | 2006 | 41 | 194414 | Qualitative Research in Psychology | Virginia Braun, Victoria Clarke |
-| 2 | [The PRISMA 2020 statement: an updated guideline for reporting systematic reviews](https://doi.org/10.1136/bmj.n71) | 2021 | 22 | 108283 | BMJ | Matthew James Page, Joanne E. McKenzie, Patrick M. Bossuyt, et al. |
-| 3 | [Evaluating Structural Equation Models with Unobservable Variables and Measurement Error](https://doi.org/10.1177/002224378101800104) | 1981 | 20 | 109190 | Journal of Marketing Research | Claes Fornell, David F. Larcker |
-| 4 | [Perceived Usefulness, Perceived Ease of Use, and User Acceptance of Information Technology](https://doi.org/10.2307/249008) | 1989 | 19 | 68483 | MIS Quarterly | Fred D. Davis |
-| 5 | [A new criterion for assessing discriminant validity in variance-based structural equation modeling](https://doi.org/10.1007/s11747-014-0403-8) | 2014 | 18 | 38556 | Journal of the Academy of Marketing Science | Jörg Henseler, Christian M. Ringle, Marko Sarstedt |
-| 6 | [Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being.](https://doi.org/10.1037//0003-066x.55.1.68) | 2000 | 17 | 46906 | American Psychologist | Richard M. Ryan, Edward L. Deci |
-| 7 | [Common method biases in behavioral research: A critical review of the literature and recommended remedies.](https://doi.org/10.1037/0021-9010.88.5.879) | 2003 | 17 | 82194 | Journal of Applied Psychology | Philip M. Podsakoff, SCOTT B. MACKENZIE, Jeong Yeon Lee, et al. |
-| 8 | [Cutoff criteria for fit indexes in covariance structure analysis: Conventional criteria versus new alternatives](https://doi.org/10.1080/10705519909540118) | 1999 | 15 | 108802 | Structural Equation Modeling A Multidisciplinary Journal | Li‐tze Hu, Peter M. Bentler |
-| 9 | [The "What" and "Why" of Goal Pursuits: Human Needs and the Self-Determination of Behavior](https://doi.org/10.1207/s15327965pli1104_01) | 2000 | 12 | 34210 | Psychological Inquiry | Edward L. Deci, Richard M. Ryan |
-| 10 | [User Acceptance of Information Technology: Toward A Unified View1](https://doi.org/10.2307/30036540) | 2003 | 12 | 45077 | MIS Quarterly | Viswanath Venkatesh, Michael G. Morris, Gordon B. Davis, et al. |
+| 1 | [Using thematic analysis in psychology](https://doi.org/10.1191/1478088706qp063oa) | 2006 | 57 | 240837 | Qualitative Research in Psychology | Virginia Braun, Victoria Clarke |
+| 2 | [The PRISMA 2020 statement: an updated guideline for reporting systematic reviews](https://doi.org/10.1136/bmj.n71) | 2021 | 45 | 145884 | BMJ | Matthew James Page, Joanne E. McKenzie, Patrick M. Bossuyt, et al. |
+| 3 | [Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being.](https://doi.org/10.1037/0003-066x.55.1.68) | 2000 | 27 | 55580 | American Psychologist | Richard M. Ryan, Edward L. Deci |
+| 4 | [Perceived Usefulness, Perceived Ease of Use, and User Acceptance of Information Technology](https://doi.org/10.2307/249008) | 1989 | 24 | 82022 | MIS Quarterly | Fred D. Davis |
+| 5 | [The Gamification of Learning: a Meta-analysis](https://doi.org/10.1007/s10648-019-09498-w) | 2019 | 18 | 2676 | Educational Psychology Review | Michael Sailer, Lisa Homner |
+| 6 | [Institutions, Institutional Change and Economic Performance](https://doi.org/10.1017/cbo9780511808678) | 1990 | 18 | 34390 | Cambridge University Press eBooks | Douglass C. North |
+| 7 | [XGBoost: A Scalable Tree Boosting System](https://doi.org/10.1145/2939672.2939785) | 2016 | 18 | 63290 | ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) | Tianqi Chen, Carlos Guestrin |
+| 8 | [The Ceiling Below the Floor: The Containment Fallacy and AGI Non-Safety](https://doi.org/10.67291/sctm1058) | 2026 | 17 | 19 |  | Forrest Landry |
+| 9 | [Why AGI Cannot Be Made Safe](https://doi.org/10.67291/uibt8862) | 2026 | 17 | 21 |  | Forrest Landry |
+| 10 | [Proximal Policy Optimization Algorithms](https://doi.org/10.48550/arxiv.1707.06347) | 2017 | 17 | 31561 | arXiv (Cornell University) | John Schulman, Filip Wolski, Prafulla Dhariwal, et al. |
 
 #### Recent Movers in game theory
 
@@ -180,6 +167,26 @@ Papers from the last 3 years (2023-2026) with most recent citations in **game th
 
 | # | Title | Year | Recent | Total | Venue | Authors |
 |---:|---|---:|---:|---:|---|---|
-| 1 | [ChatGPT for good? On opportunities and challenges of large language models for education](https://doi.org/10.1016/j.lindif.2023.102274) | 2023 | 5 | 7590 | Learning and Individual Differences | Enkelejda Kasneci, Kathrin Seßler, Stefan Küchemann, et al. |
-| 2 | [Examining the effectiveness of gamification as a tool promoting teaching and learning in educational settings: a meta-analysis](https://doi.org/10.3389/fpsyg.2023.1253549) | 2023 | 4 | 236 | Frontiers in Psychology | Minzi Li, Siyu Ma, Yuyang Shi |
+| 1 | [The Ceiling Below the Floor: The Containment Fallacy and AGI Non-Safety](https://doi.org/10.67291/sctm1058) | 2026 | 17 | 19 |  | Forrest Landry |
+| 2 | [Why AGI Cannot Be Made Safe](https://doi.org/10.67291/uibt8862) | 2026 | 17 | 21 |  | Forrest Landry |
+| 3 | [Ape Trap: The Runaway Artificialization of Our Planet](https://doi.org/10.67291/fqer8044) | 2026 | 12 | 15 |  | Forrest Landry |
+| 4 | [Qwen3 Technical Report](https://doi.org/10.48550/arxiv.2505.09388) | 2025 | 12 | 17885 | arXiv (Cornell University) | Yang, An, A. Li, Baosong Yang, et al. |
+| 5 | [ChatGPT for good? On opportunities and challenges of large language models for education](https://doi.org/10.1016/j.lindif.2023.102274) | 2023 | 11 | 12010 | Learning and Individual Differences | Enkelejda Kasneci, Kathrin Seßler, Stefan Küchemann, et al. |
+| 6 | [Minesweeper Madness: Why Even Infinite Intelligence Does Not Solve the World. A companion to The Ceiling Below the Floor](https://doi.org/10.67291/dlrm7000) | 2026 | 10 | 12 |  | Forrest Landry |
+| 7 | [GPT-4 Technical Report](https://doi.org/10.48550/arxiv.2303.08774) | 2023 | 10 | 55729 | arXiv (Cornell University) | OpenAI, Achiam, Josh, Adler, Steven, et al. |
+| 8 | [Why No Control Suffices](https://doi.org/10.67291/mzqs9079) | 2026 | 9 | 10 |  | Forrest Landry |
+| 9 | [Artificial intelligence in higher education: the state of the field](https://doi.org/10.1186/s41239-023-00392-8) | 2023 | 8 | 3726 | International Journal of Educational Technology in Higher Education | Helen Crompton, Diane Burke |
+| 10 | [DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning](https://doi.org/10.1038/s41586-025-09422-z) | 2025 | 7 | 18918 | Nature | Daya Guo, Dejian Yang, Haowei Zhang, et al. |
+
+#### Future Hits in game theory
+
+Papers with high recency ratio but < 100 total citations in **game theory**. Window last 10 days. Sampled up to 2000 recent works.
+
+| # | Title | Year | Recent | Total | Venue | Authors |
+|---:|---|---:|---:|---:|---|---|
+| 1 | [Why No Control Suffices](https://doi.org/10.67291/mzqs9079) | 2026 | 9 | 10 |  | Forrest Landry |
+| 2 | [The Ceiling Below the Floor: The Containment Fallacy and AGI Non-Safety](https://doi.org/10.67291/sctm1058) | 2026 | 17 | 19 |  | Forrest Landry |
+| 3 | [Minesweeper Madness: Why Even Infinite Intelligence Does Not Solve the World. A companion to The Ceiling Below the Floor](https://doi.org/10.67291/dlrm7000) | 2026 | 10 | 12 |  | Forrest Landry |
+| 4 | [Why AGI Cannot Be Made Safe](https://doi.org/10.67291/uibt8862) | 2026 | 17 | 21 |  | Forrest Landry |
+| 5 | [Ape Trap: The Runaway Artificialization of Our Planet](https://doi.org/10.67291/fqer8044) | 2026 | 12 | 15 |  | Forrest Landry |
 <!-- TRENDING-END -->
